@@ -73,7 +73,7 @@ Leave these to the maintainers. Do not change them in a pull request:
 
 - the version in `package.json` (both places), README, AGENTS.md and the deploy YAML
 - container images (`<version>-ocp4.22` and `-ocp4.21`; published tags are never overwritten)
-- git tags and the storefront catalog rows
+- git tags and the rows in `external-tool.yaml` (this tool has no storefront catalog rows)
 
 ## License
 

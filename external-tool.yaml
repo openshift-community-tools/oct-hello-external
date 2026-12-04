@@ -24,6 +24,7 @@ spec:
     contact: https://github.com/openshift-community-tools/oct-hello-external/security/advisories
     network:
       ingress: console-only
+      networkPolicy: true
     secrets:
       access: none
   versions:
