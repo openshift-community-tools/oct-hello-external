@@ -22,10 +22,14 @@ Displays a single page with:
 
 ## Installing as an external extension
 
-1. Open the OCT storefront on your cluster
-2. Click "Add external extension"
-3. Paste the contents of [`external-tool.yaml`](external-tool.yaml)
-4. The storefront creates the Namespace, Deployment, Service, and ConsolePlugin
+1. Open any Community Tools hub on your cluster (the OCT storefront must be installed)
+2. Click **Add external extension**
+3. Paste or upload [`external-tool.yaml`](external-tool.yaml)
+4. Check the review screen and install: the storefront generates the Namespace, Deployment, Service, NetworkPolicy and ConsolePlugin, and enables the plugin
+
+An external tool is added on one cluster only and isn't reviewed by OCT maintainers; the cluster policy decides whether it is reviewed before install or blocked. See the [OCT extension guide](https://github.com/openshift-community-tools/oct-storefront/blob/main/docs/extension-standard.md#84-tiers-catalog-tools-and-external-tools).
+
+**Remove** disables the plugin and deletes nothing on the cluster; to remove it completely, delete the `oct-hello-external` namespace and the ConsolePlugin `oct-hello-external`.
 
 ## Contributing
 
