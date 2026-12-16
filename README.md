@@ -35,7 +35,7 @@ An external tool is added on one cluster only and isn't reviewed by OCT maintain
 
 See [CONTRIBUTING.md](CONTRIBUTING.md): setup, `yarn verify`, testing on your own cluster, the project rules and what maintainers do at release.
 
-Do **not** hardcode environment-specific values. See `.cursor/rules/oct-no-env-hardcoding.mdc`.
+Do **not** hardcode environment-specific values. See the guide's rule ([8.6](https://github.com/openshift-community-tools/oct-storefront/blob/main/docs/extension-standard.md#86-no-environment-hardcoding)).
 
 ## Build
 
