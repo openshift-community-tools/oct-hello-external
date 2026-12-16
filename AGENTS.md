@@ -57,7 +57,7 @@ This plugin **does not** register the Community Tools section or hubs. Open from
 
 ## No environment-specific hardcoding
 
-Never bake in lab hostnames, StorageClasses, networks, or similar. See `.cursor/rules/oct-no-env-hardcoding.mdc`.
+Never bake in lab hostnames, StorageClasses, networks, or similar. See the guide's rule ([8.6](https://github.com/openshift-community-tools/oct-storefront/blob/main/docs/extension-standard.md#86-no-environment-hardcoding)).
 
 ## PatternFly 6
 
